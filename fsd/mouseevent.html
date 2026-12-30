@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial scale=1.0">
+        <title>Mouse Events</title>
+        <style>
+            #box{
+                height:300px;
+                width:300px;
+                background-color:cyan;
+                margin:200px 0 0 100px;
+                border:5px solid rgb(85,85,235);
+
+            }
+        </style>
+        <script>
+            function eventcall(){
+                alert('these are the mouse events');
+
+            }
+            function events(){
+                alert('these are the second mouse events')
+            }
+        </script>
+    </head>
+    <body>
+
+        <div id ="box" oncontextmenu="eventcall()">this is section A</div>
+        
+    </body>
+</html>
